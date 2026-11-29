@@ -20,6 +20,8 @@ assets/
   transfer.js       Saved progress, shared by both pages: reading it the same
                     way on each, and export and import
   transfer.css      The import dialog, which both pages can open
+  count.js          Anonymous visit counts (GoatCounter); off until it has
+                    the site's code
 exams/
   manifest.js       The catalog: one entry per exam
   <subject>-form<N>/
